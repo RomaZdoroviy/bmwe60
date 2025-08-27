@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url('https://mediapool.bmwgroup.com/cache/P9/202207/P90472380/P90472380-bmw-headquarters-by-karl-schwanzer-photo-myrzik-and-jarisch-07-2022-2250px.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  background-color: rgba(0, 0, 0, 0.4); /* можеш змінити прозорість */
+  width: 100%;
+  min-height: 100vh; /* тепер висота не обмежена */
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.car-image {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  margin: 30px 0;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.car-image:hover {
+  transform: scale(1.02);
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #0071c5;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: background 0.3s ease, transform 0.3s ease;
+  transform-origin: center;
+  transform: scale(1);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #005a9e;
+  transform: scale(1.05);
+}
+
+a img {
+  border: none;
+  text-decoration: none;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Додатково для мобільних */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8em;
+  }
+  .car-image {
+    max-width: 100%;
+    margin: 20px 0;
+  }
+  .btn {
+    padding: 12px 20px;
+    font-size: 1em;
+  }
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #0071c5;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: background 0.3s ease, transform 0.3s ease;
+  transform-origin: center;
+  transform: scale(1);
+  cursor: pointer;
+}
+
+/* Відстань між кнопками */
+.history-btn {
+  margin-bottom: 10px;
+}
+
+.btn:hover {
+  background-color: #005a9e;
+  transform: scale(1.05);
+}
+
+/* Мобільна адаптивність кнопок */
+@media (max-width: 480px) {
+  .btn {
+    padding: 12px 20px;
+    font-size: 1em;
+  }
+}

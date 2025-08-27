@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конфігуратор BMW M5 E60</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #000000, #1a1a1a);
+      color: white;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .car-image {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 30px 0;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .car-image:hover {
+      transform: scale(1.02);
+    }
+
+    .btn {
+      padding: 15px 30px;
+      background-color: #0071c5;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      margin-top: 20px;
+      display: inline-block;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #005a9e;
+      transform: scale(1.05);
+    }
+
+    .color-options {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .color-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid white;
+      transition: transform 0.2s;
+    }
+
+    .color-circle:hover {
+      transform: scale(1.1);
+    }
+
+    .interior-picker {
+      display: none;
+      margin-top: 30px;
+    }
+
+    .interior-picker select {
+      padding: 10px;
+      font-size: 1em;
+      border-radius: 8px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>BMW M5 E60 Конфігуратор</h1>
+    <p>Створи свою ідеальну M5 — вибери колір, інтер’єр та опції</p>
+
+    <img src="img/placeholder.jpg" alt="BMW M5 E60" class="car-image" id="carImage">
+
+    <div class="color-options">
+      <div class="color-circle" style="background-color:# bronze;" onclick="selectColor('sepang')" title="Sepang Bronze"></div>
+      <div class="color-circle" style="background-color:#990000;" onclick="selectColor('indianapolis')" title="Indianapolis Red"></div>
+      <div class="color-circle" style="background-color:#4169E1;" onclick="selectColor('montego')" title="Montego Blue"></div>
+      <div class="color-circle" style="background-color:#C0C0C0;" onclick="selectColor('silver')" title="Silver Grey"></div>
+      <div class="color-circle" style="background-color:#708090;" onclick="selectColor('space')" title="Space Grey"></div>
+    </div>
+
+    <div id="step2" style="display: none;">
+      <div class="interior-picker" id="interiorPicker">
+        <label for="interiorSelect">Оберіть колір салону:</label><br>
+        <select id="interiorSelect">
+          <option>Black</option>
+          <option>Silverstone II</option>
+          <option>Indianapolis Red</option>
+          <option>Portland Beige</option>
+          <option>Platinum</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="nextButtonContainer">
+      <div class="btn" id="nextBtn" style="display: none;" onclick="showInteriorPicker()">Продовжити</div>
+    </div>
+  </div>
+
+  <script>
+    function selectColor(color) {
+      const image = document.getElementById("carImage");
+      image.src = `img/${color}.jpg`;
+      document.getElementById("nextBtn").style.display = "inline-block";
+    }
+
+    function showInteriorPicker() {
+      document.getElementById("step2").style.display = "block";
+      document.getElementById("nextButtonContainer").style.display = "none";
+    }
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конфігуратор BMW M5 E60</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #000000, #1a1a1a);
+      color: white;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .car-image {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 30px 0;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .car-image:hover {
+      transform: scale(1.02);
+    }
+
+    .btn {
+      padding: 15px 30px;
+      background-color: #0071c5;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      margin-top: 20px;
+      display: inline-block;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #005a9e;
+      transform: scale(1.05);
+    }
+
+    .color-options {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .color-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid white;
+      transition: transform 0.2s;
+    }
+
+    .color-circle:hover {
+      transform: scale(1.1);
+    }
+
+    .interior-picker {
+      display: none;
+      margin-top: 30px;
+    }
+
+    .interior-picker select {
+      padding: 10px;
+      font-size: 1em;
+      border-radius: 8px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>BMW M5 E60 Конфігуратор</h1>
+    <p>Створи свою ідеальну M5 — вибери колір, інтер’єр та опції</p>
+
+    <img src="img/placeholder.jpg" alt="BMW M5 E60" class="car-image" id="carImage">
+
+    <div class="color-options">
+      <div class="color-circle" style="background-color:# bronze;" onclick="selectColor('sepang')" title="Sepang Bronze"></div>
+      <div class="color-circle" style="background-color:#990000;" onclick="selectColor('indianapolis')" title="Indianapolis Red"></div>
+      <div class="color-circle" style="background-color:#4169E1;" onclick="selectColor('montego')" title="Montego Blue"></div>
+      <div class="color-circle" style="background-color:#C0C0C0;" onclick="selectColor('silver')" title="Silver Grey"></div>
+      <div class="color-circle" style="background-color:#708090;" onclick="selectColor('space')" title="Space Grey"></div>
+    </div>
+
+    <div id="step2" style="display: none;">
+      <div class="interior-picker" id="interiorPicker">
+        <label for="interiorSelect">Оберіть колір салону:</label><br>
+        <select id="interiorSelect">
+          <option>Black</option>
+          <option>Silverstone II</option>
+          <option>Indianapolis Red</option>
+          <option>Portland Beige</option>
+          <option>Platinum</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="nextButtonContainer">
+      <div class="btn" id="nextBtn" style="display: none;" onclick="showInteriorPicker()">Продовжити</div>
+    </div>
+  </div>
+
+  <script>
+    function selectColor(color) {
+      const image = document.getElementById("carImage");
+      image.src = `img/${color}.png`;
+      document.getElementById("nextBtn").style.display = "inline-block";
+    }
+
+    function showInteriorPicker() {
+      document.getElementById("step2").style.display = "block";
+      document.getElementById("nextButtonContainer").style.display = "none";
+    }
+  </script>
+</body>
+</html>
